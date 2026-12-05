@@ -1,60 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>プライバシーポリシー</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="ScrollMemoのメモや予定の保存と削除、広告の同意、プレミアムの購入、お問い合わせに関するプライバシーポリシーです。">
+<title>プライバシーポリシー | ScrollMemo</title>
+<style>
+:root { color-scheme:light dark; --bg:#fff; --muted:#4d5d79; --ink:#182238; --line:#d8e0ee; --accent:#164dc7; --tint:#f2f6fe; }
+@media (prefers-color-scheme: dark) { :root { --bg:#101727; --muted:#b3bfd4; --ink:#f0f4fc; --line:#34435f; --accent:#a0c0ff; --tint:#1a2640; } }
+* { box-sizing:border-box; }
+body { margin:auto; max-width:48rem; padding:0 clamp(1.2rem,5vw,3rem); font:1rem/1.95 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN",sans-serif; color:var(--ink); background:var(--bg); overflow-wrap:anywhere; }
+a { color:var(--accent); text-underline-offset:.25em; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+header,footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding:1.2rem 0; font-size:.9375rem; }
+header { border-bottom:1px solid var(--line); }
+header strong { font-size:1.125rem; }
+h1 { font-size:clamp(1.375rem,6vw,2.5rem); line-height:1.45; letter-spacing:.015em; margin:clamp(2rem,6vw,4rem) 0 .45rem; }
+.date { color:var(--muted); font-size:.9375rem; margin:0 0 1.4rem; }
+p { margin:1rem 0; }
+nav { display:flex; gap:.45rem 1.25rem; flex-wrap:wrap; padding:1.1rem 1.25rem; margin:1.8rem 0; background:var(--tint); border-radius:.55rem; }
+nav a { display:block; font-size:.9375rem; padding:.15rem 0; }
+section { margin:2.6rem 0; scroll-margin-top:1.5rem; }
+h2 { font-size:clamp(1.2rem,3.5vw,1.5rem); line-height:1.6; margin:0 0 .85rem; }
+section+section,footer { padding-top:1.8rem; border-top:1px solid var(--line); }
+table { width:100%; border-collapse:collapse; table-layout:fixed; line-height:1.75; margin:1.3rem 0; }
+th,td { text-align:left; vertical-align:top; padding:.8rem clamp(.5rem,2vw,1.1rem); border-bottom:1px solid var(--line); }
+th { background:var(--tint); }
+footer { margin-bottom:2rem; }
+</style>
 </head>
-<body>
-  <h1>プライバシーポリシー</h1>
-
-  <p>
-    本プライバシーポリシーは、ScrollMemoApp（以下「本アプリ」）における、
-    ユーザーの情報の取り扱いについて説明するものです。
-  </p>
-
-  <h2>1. 取得する情報</h2>
-  <ul>
-    <li>ユーザーが入力・作成するテキスト（メモ内容、ハッシュタグ等）</li>
-    <li>ユーザーが選択または撮影した画像</li>
-    <li>アプリの使用状況に関する情報（広告表示に関連する情報）</li>
-    <li>クラッシュ情報およびパフォーマンスデータ</li>
-  </ul>
-
-  <h2>2. 情報の利用目的</h2>
-  <ul>
-    <li>アプリの機能提供および正常な動作のため</li>
-    <li>アプリの品質向上および不具合修正のため</li>
-    <li>広告表示のため（Google AdMob）</li>
-  </ul>
-
-  <h2>3. 情報の保存・管理</h2>
-  <ul>
-    <li>ユーザーが作成したデータは、端末内（CoreData）に保存されます。</li>
-    <li>バックアップは、ユーザー操作によりJSONファイルとして書き出し・読み込みされます。</li>
-    <li>開発者がユーザーの個人データをサーバー上で収集・保存することはありません。</li>
-  </ul>
-
-  <h2>4. 第三者への提供</h2>
-  <p>
-    本アプリでは、以下の第三者サービスを利用する場合があります。
-  </p>
-  <ul>
-    <li>Google AdMob（広告配信）</li>
-    <li>Apple（StoreKitによる課金処理、App Store配信）</li>
-  </ul>
-
-  <h2>5. トラッキングについて</h2>
-  <p>
-    本アプリは、ユーザーを追跡する目的でデータを収集することはありません。
-    広告は非パーソナライズ広告を使用しています。
-  </p>
-
-  <h2>6. お問い合わせ</h2>
-  <p>
-    本ポリシーに関するお問い合わせは、以下までご連絡ください。
-  </p>
-  <p>
-    メールアドレス：example@example.com
-  </p>
+<body id="top">
+<header><strong>ScrollMemo</strong><a href="https://scrollmemo-app-support.kao0128kao.chatgpt.site">サポート</a></header>
+<main>
+<h1>プライバシーポリシー</h1>
+<p class="date">更新日　<time datetime="2026-12-05">2026年12月5日</time></p>
+<p>ScrollMemo（ScrollMemoApp）で書いたメモや添付した写真・動画は、iPhone・iPadのアプリ内に保存します。このポリシーでは、端末での保存と削除、広告や購入に使う情報、お問い合わせ時に開発者へ届く情報について説明します。</p>
+<nav aria-label="目次">
+<a href="#on-device">端末内の情報</a>
+<a href="#backup">保存と削除</a>
+<a href="#ads">広告と同意</a>
+<a href="#purchase">購入と復元</a>
+<a href="#contact">お問い合わせ</a>
+</nav>
+<section id="on-device">
+<h2>メモ・予定・写真の利用</h2>
+<p>アプリは、メモの本文、ハッシュタグ、チェックリスト、画像・動画、予定の名前・日時、リマインダー、下書き、テンプレート、アプリ内のアカウント名・アイコンなどを端末に保存し、表示・編集・検索・通知に使います。アプリ内のアカウントは、端末の中でメモを分けて管理するためのものです。画像内の文字検索と、対応端末で利用できるAI検索も端末上で処理します。</p>
+<p>確定した検索語は、最近使ったものから最大100件を端末内に保存します。検索履歴とアプリの設定は、同じ端末のアプリ内アカウントに共通です。</p>
+<p>写真・動画を追加するときは、利用者が選んだ項目をアプリに取り込みます。撮影にはカメラを、写真アプリへ書き出す操作には写真ライブラリへの保存権限を使います。リマインダーを設定すると、端末の通知機能がメモや予定の通知を表示します。ロック画面での通知内容の表示や、カメラ・写真へのアクセス許可は端末の「設定」で変更できます。</p>
+</section>
+<section id="backup">
+<h2>バックアップ・書き出し・削除</h2>
+<p>「設定」→「データのバックアップ」から、アカウントごとにメモ、画像・動画、予定などをZIPファイルに書き出せます。ZIPにはゴミ箱内のメモも含まれ、パスワードは設定されません。プレミアムの「CSV書き出し」では、アカウント名やメモ本文などを含む一覧を保存できます。ファイルを開ける人が内容を読めるので、保存先や共有先をご確認ください。</p>
+<p>iCloud Driveなどを保存先に選んだ場合は、そのサービスがファイルを扱います。端末のバックアップや写真の同期には、端末で選択した設定が適用されます。</p>
+<p>ゴミ箱が有効な場合、削除したメモはゴミ箱に残ります。ゴミ箱から完全に削除するか、自動削除までの日数を設定できます。予定を残す設定にした場合や、ゴミ箱を使わずにメモを削除した場合は、関連する予定が残ります。予定表で対象の予定を開き、「予定を解除」を選ぶと削除できます。</p>
+<p>アカウントとそのメモ・予定をまとめて削除するには、フィードのサイドメニューで「アカウント」を開き、対象のアカウントのゴミ箱アイコンを使います。共通の検索履歴や設定は残ります。端末の「Appを削除」でアプリを削除すると、端末内のアプリデータも削除されます。書き出したZIPやCSV、写真アプリやクラウドに保存したコピーは、それぞれの保存先で削除してください。</p>
+</section>
+<section id="ads">
+<h2>広告とプライバシーの選択</h2>
+<p>無料プランの広告にはGoogle AdMobを使用します。Googleの広告SDKは、端末の設定、適用される地域、利用者の選択、広告配信の設定に応じて、次の情報をGoogleに送信する場合があります。</p>
+<table aria-label="Googleの広告SDKが扱う情報と目的">
+<thead><tr><th scope="col">情報</th><th scope="col">主な目的</th></tr></thead>
+<tbody>
+<tr><td>IPアドレス、そこから推定されるおおよその位置、端末識別子</td><td>広告の配信、地域に応じた処理、広告効果の測定・分析</td></tr>
+<tr><td>表示した広告、タップ、動画の視聴などの操作情報</td><td>広告の表示・効果測定、広告サービスの改善</td></tr>
+<tr><td>クラッシュ、動作速度などのパフォーマンス情報、その他の診断情報</td><td>不具合の調査、動作や広告サービスの改善</td></tr>
+</tbody></table>
+<p>アプリはメモの本文・写真・予定名を広告リクエストに含めません。本アプリはAppleの追跡許可（ATT）を要求せず、アプリ独自に広告識別子（IDFA）を取得しません。Googleの広告SDKは、広告や分析のために端末識別子を扱います。追跡が許可されている場合は、広告のトラッキングに使われることがあります。</p>
+<p>起動時にGoogleの同意管理機能（User Messaging Platform）を使い、地域や同意状況に応じた選択肢を確認します。この処理では、おおよその位置、同意画面での操作、動作に関する情報が使われる場合があります。選択が必要な場合は同意画面が表示され、広告を要求できる状態になってから広告を読み込みます。「設定」に「広告のプライバシー設定」が表示されている場合は、そこから同意内容を見直し、変更または撤回できます。広告のパーソナライズは、適用される設定と選択に従います。プレミアムの利用中はアプリ内広告を表示しません。<a href="https://developers.google.com/admob/ios/privacy?hl=ja">Googleの同意管理の仕組み</a></p>
+<p>Googleでの情報の利用や保存期間については、<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによる情報の利用</a>、<a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ja">広告SDKで扱う情報</a>、<a href="https://policies.google.com/technologies/retention?hl=ja">Googleのデータ保持方針</a>をご覧ください。</p>
+</section>
+<section id="purchase">
+<h2>プレミアムの購入と復元</h2>
+<p>購入と支払いはAppleのApp Storeが処理します。本アプリは、AppleのStoreKitから受け取る商品、取引の検証結果、契約の有効期限・失効状況などを使って、プレミアム機能の利用・復元を管理します。契約の管理・解約はApple Accountのサブスクリプション設定から行えます。<a href="https://www.apple.com/jp/legal/privacy/data/ja/app-store/">App Storeとプライバシー</a></p>
+</section>
+<section id="contact">
+<h2>お問い合わせ</h2>
+<p>「設定」→「お問い合わせ」からメールを作成すると、アプリのバージョン、端末の種類、OSのバージョンが本文に入ります。送信前に内容を編集でき、ご利用のメールアプリで送信した時点で開発者に届きます。開発者は、送信元のメールアドレス、本文、利用者が添付した画像などを、お問い合わせへの回答と不具合調査に使用します。送受信にはメールサービスを利用します。</p>
+<p>本ポリシーへのご質問や、お問い合わせ時に送った個人情報の削除のご相談は、<a href="mailto:d.ito.appsupport@gmail.com">d.ito.appsupport@gmail.com</a> までお寄せください。<a href="https://scrollmemo-app-support.kao0128kao.chatgpt.site">ScrollMemoApp サポート</a></p>
+</section>
+</main>
+<footer><span>ScrollMemo</span><a href="#top">ページの先頭へ</a></footer>
 </body>
 </html>
